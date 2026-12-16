@@ -142,14 +142,15 @@ leaves only primes $p\ge37$, while the elementary estimates for the
 proposed height argument already work for $p\ge19$.
 
 \paragraph{Provenance and scope.}
-The starting materials are the supplied manuscripts \emph{Beal's conjecture
-and primes of order three}, \emph{Absolute spectral height inequalities on
-the projective line} and \emph{Simultaneous adelic comparison and arithmetic
-tensor geometry}, together with the accompanying Lean sources. Their
-statements are not invoked as proof steps. This is an independent reworking
-of the equal-exponent case, not an OpenAI paper or a formally verified
-translation. In particular, the implication from Beal's conjecture does
-not verify the specialized comparisons proposed here.
+We adapt the equal-exponent argument in \mbox{OpenAI's}
+\emph{Beal's conjecture and primes of order three}~\cite{oai-beal}.
+The height argument and simultaneous comparisons draw on OpenAI's
+work on spectral heights~\cite{oai-height} and arithmetic tensor
+geometry~\cite{oai-adelic}. We aim to derive the required estimates here
+without invoking those results as proof steps. The accompanying Lean work
+builds on OpenAI's published sources~\cite{oai-lean}. The proof of
+Fermat's Last Theorem via Beal's conjecture in those sources does not
+verify the comparisons in Proposition~\ref{thm:joint-tree} of this draft.
 
 \tableofcontents
 
@@ -15526,4 +15527,46 @@ in Theorem~\ref{thm:tree} by itself settles neither question. For
 $p\ge37$, \eqref{eq:large-slack} would allow $J_1+\mathcal E\le192$;
 that margin can absorb only quantified errors. No claim of formal
 verification or independent validation is made.
+
+\clearpage
+\markboth{Acknowledgments and references}{}
+\pdfbookmark[1]{Acknowledgments}{acknowledgments}
+\section*{Acknowledgments}
+We thank OpenAI for making the preprints and Lean sources in the
+\emph{OpenAI Math Release} publicly available. They provided the
+mathematical starting point for this draft and the source material for
+the accompanying Lean work. We also acknowledge the product formula for
+measurements on frequency intervals in~\cite{oai-emw}, which enters the
+height bounds in~\cite{oai-beal}. Responsibility for the adaptations and
+any errors in this independent draft rests with this project.
+
+\pdfbookmark[1]{References}{references}
+\begin{thebibliography}{5}
+\bibitem{oai-beal}
+OpenAI.
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf}{\emph{Beal's conjecture and primes of order three}}.
+OpenAI Math Release preprint, December 14, 2026.
+
+\bibitem{oai-height}
+OpenAI.
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf}{\emph{Absolute spectral height inequalities on the projective line}}.
+OpenAI Math Release preprint, December 14, 2026.
+
+\bibitem{oai-adelic}
+OpenAI.
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf}{\emph{Simultaneous adelic comparison and arithmetic tensor geometry}}.
+OpenAI Math Release preprint, December 14, 2026.
+
+\bibitem{oai-lean}
+OpenAI.
+\href{https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean}{\emph{OpenAI Math Release, Lean sources}}.
+Revision \texttt{d8a83e95f278}, 2026.
+See the formalization guide
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md}{\emph{Beal's conjecture and powerful progressions}}.
+
+\bibitem{oai-emw}
+OpenAI.
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf}{\emph{The Erd\H{o}s--Mollin--Walsh conjecture and gaps in powerful progressions}}.
+OpenAI Math Release preprint, December 14, 2026.
+\end{thebibliography}
 \end{document}

@@ -4,6 +4,15 @@
 
 **Research draft, December 15, 2026.** The paper proposes an elementary argument for Fermat's Last Theorem. Independent verification is incomplete. The manuscript includes an AI authorship disclosure on its first page.
 
+## Acknowledgments
+
+We thank OpenAI for publishing the mathematical arguments and [Lean sources](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean) on which this project builds. The manuscript reworks the equal-exponent case of [*Beal's conjecture and primes of order three*](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf). Its approach to heights and simultaneous comparison draws on two further OpenAI preprints from the December 14, 2026 release.
+
+- [*Absolute spectral height inequalities on the projective line*](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf)
+- [*Simultaneous adelic comparison and arithmetic tensor geometry*](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf)
+
+OpenAI's [formalization guide](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md) describes a Lean proof of Fermat's Last Theorem via Beal's conjecture. That proof does not verify the separate argument in Proposition 21.5 of this independent draft.
+
 ## Formalization status
 
 The Lean work focuses on Propositions 8.7 and 21.5. The equal-exponent argument in Proposition 21.5 remains open in this project. In particular, the local comparisons still need to be established on a common tree with the specified records retained. Checking individual declarations does not establish the manuscript's main claim.
