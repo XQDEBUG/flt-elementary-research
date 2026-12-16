@@ -1,0 +1,12 @@
+.DS_Store
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+/upstream/OAI/
+/upstream/vendor/
